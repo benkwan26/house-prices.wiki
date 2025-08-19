@@ -1,5 +1,5 @@
 # Overview
-This project implements a machine learning script to predict California housing prices using the [I'm an inline-style link](https://www.kaggle.com/datasets/camnugent/california-housing-prices) dataset. It combines data preprocessing, feature engineering, visualization, and model training to provide insights into housing market patterns and build predictive models.
+This project implements a machine learning script to predict California housing prices using the [housing.csv](https://www.kaggle.com/datasets/camnugent/california-housing-prices) dataset. It combines data preprocessing, feature engineering, visualization, and model training to provide insights into housing market patterns and build predictive models.
 
 # Data Exploration
 The script begins with exploratory data analysis (EDA) to better understand the dataset. Our goal is to look for features that stand out in trying to best predict our target feature which is `median_house_value`.
